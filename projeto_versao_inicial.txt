@@ -1,1 +1,2 @@
 [Versão C2] Funcionalidade de Login concluída.
+[Versão C3] Módulo de cadastro iniciado.
